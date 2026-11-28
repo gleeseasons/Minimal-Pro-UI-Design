@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimal Pro UI Design"
+  short_description: "Professional UI rules, preferences, and project design records"
+  default_prompt: "Use $minimal-pro-ui-design to design this interface, clarify missing preferences, and maintain MPUD.md in my language."

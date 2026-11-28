@@ -41,7 +41,7 @@ mkdir -p "$HOME/.agents/skills" && git clone --depth 1 https://github.com/gleese
 请从 https://github.com/gleeseasons/Minimal-Pro-UI-Design 安装 minimal-pro-ui-design Skill。Skill 位于仓库根目录。
 ```
 
-提供仓库地址即可，无需配置名称映射。仅说 `install minimal-pro-ui-design` 不能保证找到这个仓库。安装后若没有出现，请重启 Codex。
+安装后若没有出现，请重启软件。
 
 安装位置与发现机制参考 [Codex 官方文档](https://learn.chatgpt.com/docs/build-skills)。其他支持 `SKILL.md` 的工具可按各自规则安装，保留完整目录。
 

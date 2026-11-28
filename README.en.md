@@ -11,6 +11,7 @@
     <a href="LICENSE">MIT license</a>
   </p>
   <p><a href="README.md">简体中文</a> | <strong>English</strong></p>
+  <p><img src="assets/poster.jpg" alt="Minimal Pro UI Design — MPUD" width="100%" /></p>
 </div>
 
 ---
@@ -32,12 +33,12 @@ Run in a macOS / Linux terminal with Git installed:
 mkdir -p "$HOME/.agents/skills" && git clone --depth 1 https://github.com/gleeseasons/Minimal-Pro-UI-Design.git "$HOME/.agents/skills/minimal-pro-ui-design"
 ```
 
-### Option 2: Ask Codex to install it
+### Option 2: Ask your agent to install it
 
-Send this message to Codex:
+Send this message to a Skills-compatible agent, such as Codex:
 
 ```text
-Use $skill-installer to install https://github.com/gleeseasons/Minimal-Pro-UI-Design. The Skill is at the repository root; install it as minimal-pro-ui-design.
+Install the minimal-pro-ui-design Skill from https://github.com/gleeseasons/Minimal-Pro-UI-Design. The Skill is at the repository root.
 ```
 
 A repository URL is sufficient; no name mapping is required. Saying only `install minimal-pro-ui-design` does not reliably identify this repository. Restart Codex if the installed Skill does not appear.

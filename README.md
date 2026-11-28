@@ -11,6 +11,7 @@
     <a href="LICENSE">MIT 许可证</a>
   </p>
   <p><strong>简体中文</strong> | <a href="README.en.md">English</a></p>
+  <p><img src="assets/poster.jpg" alt="Minimal Pro UI Design — MPUD" width="100%" /></p>
 </div>
 
 ---
@@ -32,12 +33,12 @@ Skill 位于仓库根目录，安装后的目录名为 `minimal-pro-ui-design`�
 mkdir -p "$HOME/.agents/skills" && git clone --depth 1 https://github.com/gleeseasons/Minimal-Pro-UI-Design.git "$HOME/.agents/skills/minimal-pro-ui-design"
 ```
 
-### 方式二：让 Codex 安装
+### 方式二：让 Agent 安装
 
-将下面这句话发送给 Codex：
+将下面这句话发送给支持 Skills 的 Agent（如 Codex）：
 
 ```text
-使用 $skill-installer 安装 https://github.com/gleeseasons/Minimal-Pro-UI-Design，Skill 位于仓库根目录，安装名为 minimal-pro-ui-design。
+请从 https://github.com/gleeseasons/Minimal-Pro-UI-Design 安装 minimal-pro-ui-design Skill。Skill 位于仓库根目录。
 ```
 
 提供仓库地址即可，无需配置名称映射。仅说 `install minimal-pro-ui-design` 不能保证找到这个仓库。安装后若没有出现，请重启 Codex。
